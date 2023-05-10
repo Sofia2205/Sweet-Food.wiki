@@ -1,4 +1,4 @@
-# Proyecto Donas 
+# Proyecto Comidas Dulces 
 
 **Integrantes:**
 * Wendy Carolina Londoño Álvarez AC
