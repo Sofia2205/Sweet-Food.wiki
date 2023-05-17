@@ -1,4 +1,4 @@
-# Proyecto Comidas Dulces 
+# Sweet-Food Comidas Dulces 
 
 **Integrantes:**
 * Wendy Carolina Londoño Álvarez AC
