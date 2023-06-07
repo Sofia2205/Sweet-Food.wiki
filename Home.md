@@ -1,4 +1,4 @@
-# Sweet Berries 
+# Sweet-Berries 
 
 **Patrocinadores:**
 * Wendy Carolina Londoño Álvarez AC
