@@ -1,0 +1,1 @@
+Seremos innovadores, liderando el sistema de comercializaciòn y distribuciòn de alimentos proporcionando bienestar ofreciendo calidad en los productos excediendo las expectativas de clientes y proveedores, contando con un personal responsable y comprometido, que garantice la exelencia operacional con responsabilidad social y brindado un adecuado retomo a los socios.
