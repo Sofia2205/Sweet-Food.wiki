@@ -1,0 +1,1 @@
+Seremos un grupo humano dedicado a la comercializaciòn de productos que proporcionan bienestar ofreciendo a la comunidad calidad, seguridad y comodidad con un equipo humano comprometido con la exelencia operacional para el bienestar de los empleados, clientes, proveedores y accionistas. 
