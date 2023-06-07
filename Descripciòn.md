@@ -1,0 +1,1 @@
+Queremos empezar un nuevo negocio de emprendimiento donde queremos vender un postre de fresas con crema, tambièn queremos tener un nuevo metodo de como ganar dinero y con esto aprender metodos de empendimiento y de como tener un negocio.
