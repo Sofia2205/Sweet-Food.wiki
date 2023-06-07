@@ -1,1 +1,1 @@
-![Fresas con crema ](https://ibb.co/G3ztwhP)
+![](https://github.com/Sofia2205/Sweet-Food/blob/main/Captura%20de%20pantalla%20(9).png)
