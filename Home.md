@@ -1,6 +1,6 @@
 # Sweet-Food Comidas Dulces 
 
-**Integrantes:**
+**Patrocinadores:**
 * Wendy Carolina Londoño Álvarez AC
 * Ana Sofia Ospina Manco MT
 
